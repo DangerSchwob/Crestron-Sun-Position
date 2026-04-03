@@ -1,0 +1,198 @@
+[BEGIN]
+  Version=1
+[END]
+[BEGIN]
+  ObjTp=FSgntr
+  Sgntr=UserSPlus
+  RelVrs=1
+  IntStrVrs=1
+  SPlusVrs=4.06.00
+  CrossCplrVrs=1.3
+[END]
+[BEGIN]
+  ObjTp=Hd
+  Cmn1=This module provides you with the help of the SunCalNet NuGet package||1
+  Cmn2=the position of the Sun. The calculation is fully offline without||1
+  Cmn3=any external services.\\\\IMPORTANT: Time, Date and Timezone must||1
+  Cmn4=be set correctly on the control system.\\\\Parameters:\\LocationName:
+  Cmn5=||1name of the location, to bind it to other submodules\\Latitude:
+  Cmn6=||1Latitude of the location, decimal sperator must be ALWAYS a dot||1
+  Cmn7=".". Independent what was set on the "DecimalSeparator" parameter.
+  Cmn8=\\Longitude: Longitude of the location, decimal sperator must be||1
+  Cmn9=ALWAYS a dot ".". Independent what was set on the "DecimalSeparator"||1
+  Cmn10=parameter.\\SunPositionCalculationIntervalSec: The interval in seconds,||1
+  Cmn11=the position of the sun will be updated. If the value is 0, it will||1
+  Cmn12=not be updated.\\DecimalSeparator: The position values are strings,||1
+  Cmn13=this parameter defines the decimal seperator you want to use for||1
+  Cmn14=your region. e.g. "." or ","\\DecimalPlaces: The number of decimal||1
+  Cmn15=places the position string have.\\\\Inputs:\\GetPosition: Polling||1
+  Cmn16=the current position.\\\\Outputs:\\Azimuth: Azimuth of the sun at||1
+  Cmn17=this location. 0°=North , 90°=East, 180°=South, 270°=West\\Altitude:
+  Cmn18=||1Altitude of the sun at this location. 0°=Horizone, 90°=Above the||1
+  Cmn19=location\\
+[END]
+[BEGIN]
+  ObjTp=Symbol
+  Exclusions=1,19,20,21,88,89,167,168,179,213,214,215,216,217,225,226,248,249,266,267,310,362,378,380,405,407,408,409,478,522,537,554,586,590,611,624,718,756,767,830,841,842,854,883,955,1032,1062,1079,1128,1129,1134,1140,1157,1158,1195,1199,1220,1221,1222,1223,1299,1348,1349,1439,1472,1473,1499,1746,1766,1803,1975,2229,2354,2514,2523,2532,2567,2574,2590,2651,2655,2706,2707,2817,2886,2938,2947,3181,3197,3233,3235,3236,3427,3454,3567,3568,3601,3602,3680,3682,3706,3708,3710,3735,3736,3816,3888,3902,3903,3912,3918,3925,3926,4176,4193,4206,4207,4308,4476,4591,4769,5360,5388,5420,5455,5497,5699,5813,5919,6150,6161,
+  Exclusions_CDS=5,6
+  Inclusions_CDS=7
+  Name=SunCal_SP_Location_v001
+  SmplCName=SunCal_SP_Location_v001.usp
+  Code=1
+  SysRev5=4.000
+  SMWRev=2.02.05
+  InputCue1=[~UNUSED~]
+  InputSigType1=Digital
+  InputCue2=[~UNUSED~]
+  InputSigType2=Digital
+  InputCue3=[~UNUSED~]
+  InputSigType3=Digital
+  InputCue4=[~UNUSED~]
+  InputSigType4=Digital
+  InputCue5=[~UNUSED~]
+  InputSigType5=Digital
+  InputCue6=[~UNUSED~]
+  InputSigType6=Digital
+  InputCue7=GetPosition
+  InputSigType7=Digital
+  OutputCue1=[~UNUSED~]
+  OutputSigType1=Digital
+  OutputCue2=[~UNUSED~]
+  OutputSigType2=Digital
+  OutputCue3=[~UNUSED~]
+  OutputSigType3=Digital
+  OutputCue4=[~UNUSED~]
+  OutputSigType4=Digital
+  OutputCue5=[~UNUSED~]
+  OutputSigType5=Digital
+  OutputCue6=[~UNUSED~]
+  OutputSigType6=Digital
+  OutputCue7=[~UNUSED~]
+  OutputSigType7=Digital
+  OutputList2Cue1=Azimuth
+  OutputList2SigType1=Serial
+  OutputList2Cue2=Altitude
+  OutputList2SigType2=Serial
+  ParamCue1=[Reference Name]
+  ParamCue2=LocationName
+  ParamSigType2=String
+  ParamCue3=Latitude
+  ParamSigType3=String
+  ParamCue4=Longitude
+  ParamSigType4=String
+  ParamCue5=DecimalSeparator
+  ParamSigType5=String
+  ParamCue6=SunPositionCalculationIntervalSec
+  ParamSigType6=Constant
+  ParamCue7=DecimalPlaces
+  ParamSigType7=Constant
+  MinVariableInputs=7
+  MaxVariableInputs=7
+  MinVariableInputsList2=0
+  MaxVariableInputsList2=0
+  MinVariableOutputs=7
+  MaxVariableOutputs=7
+  MinVariableOutputsList2=2
+  MaxVariableOutputsList2=2
+  MinVariableParams=6
+  MaxVariableParams=6
+  Expand=expand_separately
+  Expand2=expand_separately
+  ProgramTree=Logic
+  SymbolTree=32
+  Hint=
+  PdfHelp=
+  HelpID= 
+  Render=4
+  Smpl-C=16
+  CompilerCode=-48
+  CompilerParamCode=27
+  CompilerParamCode5=14
+  NumFixedParams=1
+  Pp1=1
+  Pp2=2
+  Pp3=3
+  Pp4=4
+  Pp5=5
+  Pp6=6
+  Pp7=7
+  MPp=7
+  NVStorage=10
+  ParamSigType1=String
+  SmplCInputCue1=o#
+  SmplCOutputCue1=i#
+  SmplCInputList2Cue1=an#
+  SmplCOutputList2Cue1=ai#
+  SPlus2CompiledName=S2_SunCal_SP_Location_v001
+  SymJam=NonExclusive
+  FileName=SunCal_SP_Location_v001.ush
+  SIMPLPlusModuleEncoding=0
+  clz1=SunCalLib
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=1
+  Tp=1
+  NoS=False
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=2
+  Tp=1
+  HD=False
+  NoS=False
+  VVS=0
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=3
+  Tp=1
+  HD=True
+  DV=48.1351
+  NoS=False
+  VVS=0
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=4
+  Tp=1
+  HD=True
+  DV=11.5820
+  NoS=False
+  VVS=0
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=5
+  Tp=1
+  HD=True
+  DV=.
+  NoS=False
+  VVS=0
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=6
+  Tp=1
+  HD=True
+  DV=60d
+  Sgn=0
+  Lng=False
+  NF=1
+  NoS=True
+  DNF=1
+  VVS=0
+[END]
+[BEGIN]
+  ObjTp=Dp
+  H=7
+  Tp=1
+  HD=True
+  DV=3d
+  Sgn=0
+  Lng=False
+  NF=1
+  NoS=True
+  DNF=1
+  VVS=0
+[END]
